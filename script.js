@@ -24,16 +24,27 @@ const cues=[
   {at:1110,title:'Una obra que invita a pensar',image:'vargas.jpg'},
   {at:1160,title:'La casa verde',image:'piura.jpg'}
 ];
-const total=1200,stage=document.getElementById('stage'),timeline=document.getElementById('timeline'),elapsed=document.getElementById('elapsed'),title=document.getElementById('cue-title'),music=document.getElementById('music'),panels=[document.getElementById('image-a'),document.getElementById('image-b')];
-let seconds=0,playing=true,last=performance.now(),current=-1,front=0,hideTimer,audioUnlocked=false;
-music.volume=.12;
-music.play().then(()=>audioUnlocked=true).catch(()=>{});
+const total=1200,$=id=>document.getElementById(id),stage=$('stage'),timeline=$('timeline'),elapsed=$('elapsed'),title=$('cue-title'),music=$('music'),panels=[$('image-a'),$('image-b')];
+const speeds=[1,1.25,1.5,2,.75];
+let seconds=0,playing=true,last=performance.now(),current=-1,front=0,hideTimer,audioReady=false,speedIndex=0,volume=.25;
+music.volume=volume;
 for(const cue of cues){const image=new Image();image.src='assets/'+cue.image}
 function format(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0')}
 function render(){const i=Math.max(0,cues.findLastIndex(c=>c.at<=seconds));if(i!==current){const cue=cues[i],back=1-front;panels[back].style.backgroundImage=`url("assets/${cue.image}")`;panels[back].setAttribute('aria-label',cue.title);panels[back].classList.add('active');panels[front].classList.remove('active');front=back;current=i;title.textContent=cue.title}elapsed.textContent=format(seconds);timeline.value=Math.floor(seconds);timeline.style.background=`linear-gradient(to right,#fff ${seconds/total*100}%,#ffffff75 ${seconds/total*100}%)`}
 function setTime(value){seconds=Math.max(0,Math.min(total,value));render()}
-function showControls(){stage.classList.add('show-controls');clearTimeout(hideTimer);hideTimer=setTimeout(()=>{if(!timeline.matches(':active')&&!timeline.matches(':focus'))stage.classList.remove('show-controls')},2200)}
-function unlockAudio(){if(audioUnlocked)return false;audioUnlocked=true;music.play().catch(()=>{});return true}
-function toggle(){playing=!playing;if(playing)music.play().catch(()=>{});else music.pause();document.getElementById('play-state').textContent=playing?'Reproduciendo':'Pausado';showControls()}
-function tick(now){if(playing){seconds=Math.min(total,seconds+(now-last)/1000);if(seconds===total){playing=false;music.pause()}}music.volume=seconds>1185?.12*(1200-seconds)/15:.12;last=now;render();requestAnimationFrame(tick)}
-timeline.addEventListener('pointerdown',unlockAudio);timeline.addEventListener('input',e=>{setTime(Number(e.target.value));showControls()});timeline.addEventListener('change',()=>timeline.blur());stage.addEventListener('pointermove',showControls);stage.addEventListener('touchstart',showControls,{passive:true});stage.addEventListener('click',e=>{if(e.target!==timeline&&!unlockAudio())toggle()});document.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();if(!unlockAudio())toggle()}if(e.code==='ArrowRight')setTime(seconds+5);if(e.code==='ArrowLeft')setTime(seconds-5);if(e.code==='KeyM'){unlockAudio();music.muted=!music.muted}if(e.code==='KeyF')document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()});render();requestAnimationFrame(tick);
+function showControls(){stage.classList.add('show-controls');clearTimeout(hideTimer);hideTimer=setTimeout(()=>{if(!stage.matches(':hover')&&!$('transport').contains(document.activeElement))stage.classList.remove('show-controls');else if(!$('transport').matches(':hover'))stage.classList.remove('show-controls')},2800)}
+function updateButtons(){$('play-button').textContent=playing?'Ⅱ':'▶';$('play-button').setAttribute('aria-label',playing?'Pausar':'Reproducir');$('sound-button').textContent=!audioReady?'♪':music.muted||volume===0?'🔇':'🔊';$('sound-button').setAttribute('aria-label',!audioReady?'Activar música':music.muted?'Activar sonido':'Silenciar');$('speed-button').textContent=speeds[speedIndex]+'×'}
+function syncAudio(){music.playbackRate=speeds[speedIndex];if(playing&&audioReady&&!music.muted){music.play().catch(()=>{audioReady=false;updateButtons()})}else music.pause();updateButtons()}
+function enableAudio(){audioReady=true;music.muted=false;syncAudio()}
+function toggle(){if(seconds>=total&&!playing)setTime(0);playing=!playing;syncAudio();$('play-state').textContent=playing?'Reproduciendo':'Pausado';showControls()}
+function tick(now){if(playing){seconds=Math.min(total,seconds+(now-last)/1000*speeds[speedIndex]);if(seconds>=total){playing=false;syncAudio()}}music.volume=seconds>1185?volume*(1200-seconds)/15:volume;last=now;render();requestAnimationFrame(tick)}
+timeline.addEventListener('input',e=>{setTime(Number(e.target.value));showControls()});
+$('transport').addEventListener('click',e=>e.stopPropagation());
+$('play-button').addEventListener('click',toggle);
+$('sound-button').addEventListener('click',()=>{if(!audioReady||music.muted)enableAudio();else{music.muted=true;syncAudio()}showControls()});
+$('volume').addEventListener('input',e=>{volume=Number(e.target.value)/100;if(volume>0){audioReady=true;music.muted=false}syncAudio();showControls()});
+$('speed-button').addEventListener('click',()=>{speedIndex=(speedIndex+1)%speeds.length;syncAudio();showControls()});
+$('fullscreen-button').addEventListener('click',()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen());
+stage.addEventListener('pointermove',showControls);stage.addEventListener('touchstart',showControls,{passive:true});stage.addEventListener('click',toggle);
+document.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();toggle()}if(e.code==='ArrowRight')setTime(seconds+5);if(e.code==='ArrowLeft')setTime(seconds-5);if(e.code==='KeyM'){if(!audioReady||music.muted)enableAudio();else{music.muted=true;syncAudio()}}if(e.code==='KeyF')document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()});
+audioReady=true;syncAudio();showControls();render();requestAnimationFrame(tick);

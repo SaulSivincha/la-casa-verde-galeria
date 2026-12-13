@@ -4,7 +4,21 @@
 <body><main id="stage" class="stage" aria-label="Galería automática de La casa verde">
   <div id="image-a" class="scene active" role="img"></div><div id="image-b" class="scene" role="img"></div><div class="shade"></div>
   <h1 id="cue-title" class="title" aria-live="polite">La casa verde</h1>
-  <div class="transport"><span id="elapsed">00:00</span><input id="timeline" type="range" min="0" max="1200" value="0" step="1" aria-label="Ir a un momento del episodio"><span>20:00</span></div>
+  <div id="transport" class="transport">
+    <input id="timeline" class="timeline" type="range" min="0" max="1200" value="0" step="1" aria-label="Ir a un momento del episodio">
+    <div class="control-row">
+      <div class="control-group">
+        <button id="play-button" type="button" aria-label="Pausar" title="Reproducir o pausar">Ⅱ</button>
+        <button id="sound-button" type="button" aria-label="Activar música" title="Activar o silenciar música">♪</button>
+        <input id="volume" type="range" min="0" max="100" value="25" aria-label="Volumen de la música">
+        <span class="time"><span id="elapsed">00:00</span> / 20:00</span>
+      </div>
+      <div class="control-group">
+        <button id="speed-button" type="button" aria-label="Cambiar velocidad" title="Cambiar velocidad">1×</button>
+        <button id="fullscreen-button" type="button" aria-label="Pantalla completa" title="Pantalla completa">⛶</button>
+      </div>
+    </div>
+  </div>
   <audio id="music" src="assets/musica.mp3" preload="auto" loop aria-label="Música instrumental de fondo"></audio>
   <span id="play-state" class="sr-only" aria-live="polite">Reproduciendo</span>
 </main><script src="script.js"></script></body></html>
