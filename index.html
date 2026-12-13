@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a14">
+  <title>La casa verde · Galería para el podcast</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage" aria-label="Galería automática de La casa verde">
+    <div id="image-a" class="scene active" role="img"></div>
+    <div id="image-b" class="scene" role="img"></div>
+    <div class="shade"></div>
+
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark"></span> LA CASA VERDE <span class="brand-sep">/</span> PODCAST VISUAL</div>
+      <div class="top-right"><span id="block-label">BLOQUE 01 · ORIGEN</span><span class="live-dot"></span></div>
+    </header>
+
+    <section class="caption" aria-live="polite">
+      <div class="eyebrow"><span id="cue-time">00:00</span><span class="divider"></span><span id="cue-tag">APERTURA</span></div>
+      <h1 id="cue-title">La casa verde</h1>
+      <p id="cue-subtitle">Un viaje entre Piura y la Amazonía peruana</p>
+    </section>
+
+    <footer class="controls">
+      <div class="timeline-row"><span id="elapsed">00:00</span><input id="timeline" type="range" min="0" max="1200" value="0" step="1" aria-label="Ir a un momento del episodio"><span>20:00</span></div>
+      <div class="control-row">
+        <div class="play-controls"><button id="previous" aria-label="Imagen anterior" title="Imagen anterior">‹</button><button id="play" class="play" aria-label="Pausar" title="Pausar">Ⅱ</button><button id="next" aria-label="Imagen siguiente" title="Imagen siguiente">›</button><span class="automatic">CAMBIO AUTOMÁTICO <span id="slide-count">01 / 14</span></span></div>
+        <div class="aux-controls"><button id="credits-toggle" aria-label="Ver créditos de imágenes">Créditos</button><button id="fullscreen" aria-label="Pantalla completa" title="Pantalla completa">⛶</button></div>
+      </div>
+    </footer>
+
+    <aside id="credits" class="credits" hidden><button id="credits-close" aria-label="Cerrar créditos">×</button><h2>Fotografías</h2><p>Imágenes de Wikimedia Commons. Las escenas de los personajes son evocaciones visuales, no retratos de ellos.</p><ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Piura_Plaza_de_Armas.jpg" target="_blank" rel="noreferrer">Piura · Alfredobi</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_Piura_de_noche.jpg" target="_blank" rel="noreferrer">Piura de noche</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Desert_al_districte_de_Castilla_des_de_la_Panamericana_Norte.jpg" target="_blank" rel="noreferrer">Desierto de Castilla</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_de_Nieva_P1010595mod.jpg" target="_blank" rel="noreferrer">Santa María de Nieva · JYB Devot</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_de_Nieva_P1010197mod.jpg" target="_blank" rel="noreferrer">Río Nieva · JYB Devot</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Mario_Vargas_Llosa.jpg" target="_blank" rel="noreferrer">Mario Vargas Llosa · Manuel González Olaechea</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Family_on_the_banks_of_the_Amazon.jpg" target="_blank" rel="noreferrer">Familia en el Amazonas</a></li>
+    </ul><p>Abre cada enlace para consultar su licencia y atribución completa.</p></aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
