@@ -23,6 +23,22 @@ Las fotos y el mapa proceden de Wikimedia Commons. Se descargaron versiones redu
 - [Nieva](https://commons.wikimedia.org/wiki/File:Nieva.jpg)
 - [Cerámica awajún en Santa María de Nieva · JEMPEKIT](https://commons.wikimedia.org/wiki/File:PINIG_AIDAU_EN_SM._NIEVA.jpg)
 - [Iglesia Nuestra Señora del Carmen, Piura](https://commons.wikimedia.org/wiki/File:Iglesia_Nuestra_Se%C3%B1ora_del_Carmen,_Piura.jpg)
+- [Calle de Piura](https://commons.wikimedia.org/wiki/File:Piura.jpg)
+- [Puente de Piura](https://commons.wikimedia.org/wiki/File:PUENTE_DE_PIURA.jpg)
+- [Edificio antiguo en la calle Tacna, Piura](https://commons.wikimedia.org/wiki/File:Edificio_antiguo_calle_Tacna,_Piura.jpg)
+- [Avenida Grau 315, Piura](https://commons.wikimedia.org/wiki/File:Avenida_Grau_315,_Piura.jpg)
+- [Jirón Huancavelica de Piura](https://commons.wikimedia.org/wiki/File:Edifici_del_jir%C3%B3n_Huancavelica_de_Piura.jpg)
+- [Plaza de Armas de Piura](https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_Piura02.jpg)
+- [Desierto de Castilla 02](https://commons.wikimedia.org/wiki/File:Desert_al_districte_de_Castilla_des_de_la_Panamericana_Norte02.jpg)
+- [Desierto de Castilla 03](https://commons.wikimedia.org/wiki/File:Desert_al_districte_de_Castilla_des_de_la_Panamericana_Norte03.jpg)
+- [Desierto de Tambo Grande 02](https://commons.wikimedia.org/wiki/File:Desert_al_districte_de_Tambo_Grande_des_de_la_Panamericana_Norte02.jpg)
+- [Población en el desierto de Tambo Grande](https://commons.wikimedia.org/wiki/File:Poblaci%C3%B3_del_desert_al_districte_de_Tambo_Grande_des_de_la_Panamericana_Norte.jpg)
+- [La Poza, panorama del río Santiago](https://commons.wikimedia.org/wiki/File:La_Poza_370-371mod.jpg)
+- [La Poza, otra vista](https://commons.wikimedia.org/wiki/File:La_Poza_P1010377mod.jpg)
+- [Pinglo](https://commons.wikimedia.org/wiki/File:Pinglo_P1010269mod.jpg)
+- [Río Santiago, otra vista](https://commons.wikimedia.org/wiki/File:Rio_Santiago_P1010353mod.jpg)
+- [Diseños de cerámica awajún](https://commons.wikimedia.org/wiki/File:Dise%C3%B1os_de_las_cer%C3%A1micas_Awajun.jpg)
+- [Elaboración de cerámica awajún](https://commons.wikimedia.org/wiki/File:Demostraci%C3%B3n_de_la_elaboraci%C3%B3n_de_la_ceramica_Awaj%C3%BAn.jpg)
 
 Música: [«Acoustic Meditation 2» de Jason Shaw / Audionautix](https://commons.wikimedia.org/wiki/File:Audionautix-com-ccby-acousticmeditation2.mp3), bajo licencia Creative Commons Attribution. Se reproduce en bucle a volumen reducido durante la presentación.
 
