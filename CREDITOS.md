@@ -16,6 +16,13 @@ Las fotos y el mapa proceden de Wikimedia Commons. Se descargaron versiones redu
 - [Río Santiago · JYB Devot](https://commons.wikimedia.org/wiki/File:Rio_Santiago_P1010412mod.jpg)
 - [Casas coloniales de Piura](https://commons.wikimedia.org/wiki/File:Colonial_Houses_in_Piura_Peru.JPG)
 - [Río Ucayali, Perú · NASA](https://commons.wikimedia.org/wiki/File:The_Ucayali_River_in_the_lowland_Amazon_rainforest_of_central_Peru_(iss074e0492148).jpg)
+- [Casa antigua en el centro de Piura](https://commons.wikimedia.org/wiki/File:CASA_ANTIGUA_EN_EL_CENTRO_DE_PIURA.jpg)
+- [Paisaje de Tambo Grande](https://commons.wikimedia.org/wiki/File:Desert_al_districte_de_Tambo_Grande_des_de_la_Panamericana_Norte.jpg)
+- [Río Santiago · Ricardo Ramírez](https://commons.wikimedia.org/wiki/File:Rio_santiago.jpg)
+- [La Poza, río Santiago · JYB Devot](https://commons.wikimedia.org/wiki/File:La_Poza_P1010321mod.jpg)
+- [Nieva](https://commons.wikimedia.org/wiki/File:Nieva.jpg)
+- [Cerámica awajún en Santa María de Nieva · JEMPEKIT](https://commons.wikimedia.org/wiki/File:PINIG_AIDAU_EN_SM._NIEVA.jpg)
+- [Iglesia Nuestra Señora del Carmen, Piura](https://commons.wikimedia.org/wiki/File:Iglesia_Nuestra_Se%C3%B1ora_del_Carmen,_Piura.jpg)
 
 Música: [«Acoustic Meditation 2» de Jason Shaw / Audionautix](https://commons.wikimedia.org/wiki/File:Audionautix-com-ccby-acousticmeditation2.mp3), bajo licencia Creative Commons Attribution. Se reproduce en bucle a volumen reducido durante la presentación.
 
